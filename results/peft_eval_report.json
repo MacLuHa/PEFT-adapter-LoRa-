@@ -1,0 +1,7 @@
+{
+  "model_name": "peft_lora",
+  "samples": 200,
+  "parse_success_rate": 0.62,
+  "tool_name_accuracy": 0.335,
+  "full_call_exact_match": 0.215
+}

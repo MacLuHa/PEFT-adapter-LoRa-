@@ -1,0 +1,21 @@
+{
+  "vanilla": {
+    "model_name": "vanilla",
+    "samples": 200,
+    "parse_success_rate": 0.275,
+    "tool_name_accuracy": 0.08,
+    "full_call_exact_match": 0.025
+  },
+  "peft_lora": {
+    "model_name": "peft_lora",
+    "samples": 200,
+    "parse_success_rate": 0.62,
+    "tool_name_accuracy": 0.335,
+    "full_call_exact_match": 0.215
+  },
+  "delta": {
+    "parse_success_rate": 0.345,
+    "tool_name_accuracy": 0.255,
+    "full_call_exact_match": 0.19
+  }
+}
